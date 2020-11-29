@@ -1,0 +1,22 @@
+Welcome to the net_eng_project wiki!
+
+**for start**
+***
+
+Steps to create a git repository and push it:
+
+* git add -A
+
+* git commit -m 'Separate files'
+
+* git fetch origin
+
+* git merge origin main
+
+* git fetch
+
+* git pull
+
+* git push origin main
+
+now we have a modified repo
