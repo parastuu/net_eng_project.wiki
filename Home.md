@@ -11,7 +11,11 @@ Steps to create a git repository and push it:
 
 * git fetch origin
 
+Fetches updates made to an online repository
+
 * git merge origin main
+
+Merges updates made online with your local work
 
 * git fetch
 
