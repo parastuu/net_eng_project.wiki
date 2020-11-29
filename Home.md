@@ -19,7 +19,9 @@ Merges updates made online with your local work
 
 * git fetch
 
-* git pull
+* git pull origin main
+
+Grabs online updates and merges them with your local work
 
 * git push origin main
 
