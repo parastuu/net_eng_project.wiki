@@ -20,3 +20,5 @@ Steps to create a git repository and push it:
 * git push origin main
 
 now we have a modified repo
+
+Wiki author: parastoo
